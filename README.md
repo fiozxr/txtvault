@@ -14,6 +14,10 @@ Once open source, always open source. Once free, always free.
 
 ---
 
+live - https://fiozxr.github.io/txtvault/
+
+---
+
 ## 🔒 Architecture: The "Russian Doll" Encryption
 
 txtvault relies on a dual-cryptography model to achieve complete zero-knowledge storage while completely bypassing traditional authentication (like OAuth or email/password).
