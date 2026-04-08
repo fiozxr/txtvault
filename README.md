@@ -1,4 +1,5 @@
-# txtvault - save you text free, AD free, encrypted, secure, multi-layerd encryption.
+# txtvault 
+save you text securely, AD free, encrypted, secure, multi-layerd encryption.
 
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Architecture](https://img.shields.io/badge/Architecture-Zero--Knowledge-000000)
